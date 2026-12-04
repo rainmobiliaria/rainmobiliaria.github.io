@@ -3446,6 +3446,9 @@ body.portada-plena:not(.is-scrolled) .mo-nav-links a.is-active::after {
 .mc-gallery .item:focus-within .cap { opacity: 1; }
 @media (max-width: 1000px) { .mc-gallery { column-count: 2; } }
 @media (max-width: 620px)  { .mc-gallery { column-count: 1; } }
+/* Safiro Lotes tiene cinco fotos: en tres columnas salían pequeñas y el
+   mosaico quedaba a medias. A dos columnas cada pieza ocupa el doble. */
+@media (min-width: 1001px) { .mc-gallery--amplia { column-count: 2; } }
 /* En pantallas sin ratón no hay «pasar por encima»: el pie va siempre. */
 @media (hover: none) {
   .mc-gallery .item::after, .mc-gallery .item .cap { opacity: 1; }

@@ -10,7 +10,7 @@ try{if(!window.matchMedia||!window.matchMedia('(prefers-reduced-motion: reduce)'
 d.setAttribute('data-entra','');
 setTimeout(function(){d.removeAttribute('data-entra');d.classList.remove('entra-go');},4000);}}catch(e){}
 d.setAttribute('data-theme','claro');})();</script>
-<link rel="stylesheet" href="/css/site.css?v=1795301495356" />
+<link rel="stylesheet" href="/css/site.css?v=1796403686749" />
 <link rel="icon" type="image/png" href="/img/favicon.png?v=1795301495356" />
 <style>
   .pd-hero {
@@ -67,41 +67,12 @@ d.setAttribute('data-theme','claro');})();</script>
 
 <nav class="pd-sub" id="pd-sub">
   <div class="pd-sub-inner">
+    <a href="#areas-comunes">Áreas comunes</a>
     <a href="#informacion">Información</a>
     <a href="#ubicacion">Ubicación</a>
-    <a href="#areas-comunes">Áreas comunes</a>
     <a href="#galeria">Galería</a>
   </div>
 </nav>
-
-<section class="mo-section mo-section--apretada" id="informacion">
-  <div class="mo-section-head">
-    <div class="idx">Información del Proyecto</div>
-  </div>
-  <div class="pd-info">
-    <dl class="pd-doc">
-      <div><dt>Ubicación</dt><dd>Av. Jesús de Nazareth y Av. América Oeste, Natasha Alta</dd></div>
-      <div><dt>Lotes</dt><dd>205 unidades</dd></div>
-      <div><dt>Metraje</dt><dd>Desde 200 m² a 250 m²</dd></div>
-      <div><dt>Precio</dt><dd>Desde $840 / m²</dd></div>
-    </dl>
-  </div>
-</section>
-
-<section class="mo-section mo-section--apretada" id="ubicacion">
-  <div class="mo-section-head">
-    <div class="idx">Ubicación</div>
-  </div>
-  <div class="pd-ubicacion">
-    <div class="pd-ubicacion-txt">
-      <p class="dir">Av. Jesús de Nazareth y Av. América Oeste, Natasha Alta — Trujillo.</p>
-      <a class="pd-maps-link" href="https://www.google.com/maps/search/?api=1&query=-8.106139,-79.048889" target="_blank" rel="noopener">Ver en Google Maps →</a>
-    </div>
-    <div class="mo-mapa mo-mapa--solo">
-      <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%201/ubicación7.png" alt="Mapa de ubicación Safiro Lotes" style="width: 100%; height: auto; border-radius: 8px;" />
-    </div>
-  </div>
-</section>
 
 <section class="pd-areas" id="areas-comunes">
   <div class="mo-section-head mo-section-head--pegada pd-areas-head">
@@ -183,6 +154,35 @@ d.setAttribute('data-theme','claro');})();</script>
   </a>
 </section>
 
+<section class="mo-section mo-section--apretada" id="informacion">
+  <div class="mo-section-head">
+    <div class="idx">Información del Proyecto</div>
+  </div>
+  <div class="pd-info">
+    <dl class="pd-doc">
+      <div><dt>Ubicación</dt><dd>Av. Jesús de Nazareth y Av. América Oeste, Natasha Alta</dd></div>
+      <div><dt>Lotes</dt><dd>205 unidades</dd></div>
+      <div><dt>Metraje</dt><dd>Desde 200 m² a 250 m²</dd></div>
+      <div><dt>Precio</dt><dd>Desde $840 / m²</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="mo-section mo-section--apretada" id="ubicacion">
+  <div class="mo-section-head">
+    <div class="idx">Ubicación</div>
+  </div>
+  <div class="pd-ubicacion">
+    <div class="pd-ubicacion-txt">
+      <p class="dir">Av. Jesús de Nazareth y Av. América Oeste, Natasha Alta — Trujillo.</p>
+      <a class="pd-maps-link" href="https://www.google.com/maps/search/?api=1&query=-8.106139,-79.048889" target="_blank" rel="noopener">Ver en Google Maps →</a>
+    </div>
+    <div class="mo-mapa mo-mapa--solo">
+      <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%201/ubicación7.png" alt="Mapa de ubicación Safiro Lotes" style="width: 100%; height: auto; border-radius: 8px; cursor: zoom-in;" data-full="/img/WEB_RA_INMOBILIARIA/PROYECTO%201/ubicación7.png" />
+    </div>
+  </div>
+</section>
+
 <section class="mo-section mo-section--full" id="galeria">
   <div class="mo-section-head mo-section-head--full mo-section-head--pegada">
     <div class="idx">Galería</div>
@@ -195,7 +195,7 @@ d.setAttribute('data-theme','claro');})();</script>
       <button type="button" data-chip="areas-comunes">Áreas comunes</button>
     </div>
   </div>
-  <div class="mc-gallery" data-chip-scope="renders">
+  <div class="mc-gallery mc-gallery--amplia" data-chip-scope="renders">
     <figure class="item" data-cat="fachada">
       <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%201/PRINCIPAL/Desarrollo%20urbano%20moderno%20al%20atardecer.png" alt="Desarrollo urbano al atardecer" loading="lazy" decoding="async"
            data-full="/img/WEB_RA_INMOBILIARIA/PROYECTO%201/PRINCIPAL/Desarrollo%20urbano%20moderno%20al%20atardecer.png" />
@@ -281,7 +281,15 @@ d.setAttribute('data-theme','claro');})();</script>
   </div>
 </footer>
 
-<script src="/js/site.js?v=1795301495356" defer></script>
-<script src="/js/motion.js?v=1795301495356" defer></script>
+<div id="lightbox" class="lb" aria-hidden="true">
+  <button class="lb-close" type="button" aria-label="Cerrar">×</button>
+  <button class="lb-prev" type="button" aria-label="Anterior">←</button>
+  <img class="lb-img" src="" alt="" />
+  <button class="lb-next" type="button" aria-label="Siguiente">→</button>
+  <div class="lb-count"></div>
+</div>
+
+<script src="/js/site.js?v=1796403686749" defer></script>
+<script src="/js/motion.js?v=1796403686749" defer></script>
 </body>
 </html>

@@ -735,11 +735,14 @@
   }
 
   /* ---------- Sub-menú de proyecto: marca la sección visible ----------
-     Sin IntersectionObserver el menú sigue funcionando: son anclas normales,
-     solo que ninguna queda resaltada. */
+     Antes se resolvía con IntersectionObserver y el margen superior se medía
+     con la barra en su sitio de reposo —debajo de la foto, no pegada arriba—,
+     así que resaltaba la sección siguiente a la que se estaba leyendo. Ahora
+     la referencia es la misma línea que usa `scroll-margin-top` al saltar a
+     un ancla: cabecera más sub-menú. */
   function initSubMenu() {
     var barra = document.getElementById('pd-sub');
-    if (!barra || typeof IntersectionObserver === 'undefined') return;
+    if (!barra) return;
     var links = barra.querySelectorAll('a[href^="#"]');
     if (!links.length) return;
 
@@ -754,31 +757,42 @@
     }
     if (!secciones.length) return;
 
-    var visibles = {};
-    var io = new IntersectionObserver(function (entries) {
-      for (var j = 0; j < entries.length; j++) {
-        visibles[entries[j].target.id] = entries[j].isIntersecting;
-      }
-      /* Gana la primera sección visible en orden de documento: al hacer
-         scroll rápido puede haber dos cruzando el umbral a la vez. */
+    var raiz = document.documentElement;
+    var altoVar = function (nombre, def) {
+      var v = parseFloat(getComputedStyle(raiz).getPropertyValue(nombre));
+      return isNaN(v) ? def : v;
+    };
+
+    var pintar = function () {
+      /* La misma referencia que usa `scroll-margin-top` en las secciones: la
+         cabecera más el sub-menú. Así, al pulsar un enlace, la sección recién
+         aterrizada ya queda marcada. */
+      var limite = altoVar('--nav-h', 92) + altoVar('--sub-h', 56) + 12;
+      /* Gana la última sección cuya cabecera ya pasó esa línea: es la que se
+         está leyendo. Ninguna al principio, cuando aún se ve la foto. */
       var activa = null;
       for (var k = 0; k < secciones.length; k++) {
-        if (visibles[secciones[k].id]) { activa = secciones[k].id; break; }
+        /* +4: el ancla deja el borde de la sección a ras de la línea y el
+           redondeo del navegador puede dejarlo uno o dos píxeles por debajo. */
+        if (secciones[k].getBoundingClientRect().top <= limite + 4) activa = secciones[k].id;
       }
       for (var id2 in porId) {
         if (Object.prototype.hasOwnProperty.call(porId, id2)) {
           porId[id2].classList.toggle('is-active', id2 === activa);
         }
       }
-    }, {
-      /* El borde superior del observador arranca por debajo de las dos barras
-         pegajosas: si no, una sección se marca activa mientras todavía está
-         tapada por el header. */
-      rootMargin: '-' + (barra.getBoundingClientRect().bottom + 8) + 'px 0px -55% 0px',
-      threshold: 0
-    });
+    };
 
-    for (var m = 0; m < secciones.length; m++) io.observe(secciones[m]);
+    var pendiente = false;
+    var alDesplazar = function () {
+      if (pendiente) return;
+      pendiente = true;
+      window.requestAnimationFrame(function () { pendiente = false; pintar(); });
+    };
+    window.addEventListener('scroll', alDesplazar, { passive: true });
+    window.addEventListener('resize', alDesplazar);
+    window.addEventListener('load', alDesplazar);
+    pintar();
   }
 
   function init() {
