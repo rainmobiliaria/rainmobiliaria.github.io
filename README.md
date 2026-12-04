@@ -9,7 +9,7 @@ archivos.
 > R+A. La estructura, las clases y los scripts no dependen de la marca, así que
 > sirve también como plantilla para otra inmobiliaria (ver `REBRANDING.md`).
 
-**Sitio publicado (GitHub Pages):** https://luisandres22.github.io/
+**Sitio publicado (GitHub Pages):** https://rainmobiliaria.github.io/
 
 ---
 
@@ -128,7 +128,7 @@ devuelven **501**. Para que funcionen hay que conectarlos a un servicio
 
 ## Despliegue
 
-El remoto es `https://github.com/LuisAndres22/LuisAndres22.github.io.git`
+El remoto es `https://github.com/rainmobiliaria/rainmobiliaria.github.io.git`
 (sitio de usuario de GitHub Pages): lo que esté en `main` se publica en
-`https://luisandres22.github.io/`. No hay workflow de CI; basta con hacer
+`https://rainmobiliaria.github.io/`. No hay workflow de CI; basta con hacer
 commit y push. El archivo `.nojekyll` evita el procesamiento de Jekyll.
