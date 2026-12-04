@@ -72,6 +72,7 @@ d.setAttribute('data-theme','claro');})();</script>
   <div class="pd-sub-inner">
     <a href="#informacion">Información</a>
     <a href="#ubicacion">Ubicación</a>
+    <a href="#areas-comunes">Áreas comunes</a>
     <a href="#galeria">Galería</a>
     <a href="#planos">Planos</a>
   </div>
@@ -107,39 +108,236 @@ d.setAttribute('data-theme','claro');})();</script>
   </div>
 </section>
 
-<section class="mo-section mo-section--full" id="galeria">
-  <div class="mo-section-head mo-section-head--full">
-    <div class="idx">Galería</div>
+<section class="pd-areas" id="areas-comunes">
+  <div class="mo-section-head mo-section-head--pegada pd-areas-head">
+    <div class="idx">Áreas comunes</div>
   </div>
-  <div class="mc-gallery">
-    <figure class="item"><img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/EXTERIORES/1.png" alt="Exterior 1" loading="lazy" /></figure>
-    <figure class="item"><img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/EXTERIORES/2.png" alt="Exterior 2" loading="lazy" /></figure>
-    <figure class="item"><img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/EXTERIORES/3.png" alt="Exterior 3" loading="lazy" /></figure>
-    <figure class="item"><img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/EXTERIORES/4.png" alt="Exterior 4" loading="lazy" /></figure>
-    <figure class="item"><img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/EXTERIORES/5.png" alt="Exterior 5" loading="lazy" /></figure>
-    <figure class="item"><img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/EXTERIORES/6.png" alt="Exterior 6" loading="lazy" /></figure>
-    <figure class="item"><img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/INTERIORES/Sala%20moderna%20con%20vista%20al%20atardecer.png" alt="Sala" loading="lazy" /></figure>
-    <figure class="item"><img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/INTERIORES/Cocina%20moderna%20con%20isla%20iluminada.png" alt="Cocina" loading="lazy" /></figure>
-    <figure class="item"><img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/INTERIORES/Dormitorio%20moderno%20con%20balcón%20al%20atardecer.png" alt="Dormitorio principal" loading="lazy" /></figure>
-    <figure class="item"><img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/INTERIORES/Dormitorio-oficina%20acogedor%20al%20atardecer.png" alt="Dormitorio oficina" loading="lazy" /></figure>
-    <figure class="item"><img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/INTERIORES/Baño%20moderno%20con%20ducha%20de%20vidrio%20y%20vanidad%20flotante.png" alt="Baño principal" loading="lazy" /></figure>
-    <figure class="item"><img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/ÁREAS%20COMUNES/Vestíbulo%20Safiro%20con%20Vista%20Urbana.png" alt="Lobby" loading="lazy" /></figure>
-    <figure class="item"><img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/ÁREAS%20COMUNES/Terraza%20de%20Parrillas%20Safiro%20al%20Atardecer.png" alt="Terraza de parrillas" loading="lazy" /></figure>
-    <figure class="item"><img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/ÁREAS%20COMUNES/Terraza%20de%20juegos%20Safiro%20al%20atardecer.png" alt="Terraza de juegos" loading="lazy" /></figure>
+  <div class="pd-carrusel" data-carrusel data-carrusel-auto>
+    <div class="pd-carrusel-visor">
+      <div class="pd-carrusel-pista" data-carrusel-pista>
+        <figure class="pd-carrusel-item is-active" data-carrusel-item="0">
+          <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/ÁREAS%20COMUNES/Vestíbulo%20Safiro%20con%20Vista%20Urbana.png" alt="Vestíbulo"
+               loading="eager" decoding="async"
+               data-full="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/ÁREAS%20COMUNES/Vestíbulo%20Safiro%20con%20Vista%20Urbana.png" />
+          <figcaption class="cap"><span class="nm">Vestíbulo</span></figcaption>
+        </figure>
+        <figure class="pd-carrusel-item" data-carrusel-item="1">
+          <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/ÁREAS%20COMUNES/Terraza%20de%20Parrillas%20Safiro%20al%20Atardecer.png" alt="Terraza de parrillas"
+               loading="lazy" decoding="async"
+               data-full="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/ÁREAS%20COMUNES/Terraza%20de%20Parrillas%20Safiro%20al%20Atardecer.png" />
+          <figcaption class="cap"><span class="nm">Terraza de parrillas</span></figcaption>
+        </figure>
+        <figure class="pd-carrusel-item" data-carrusel-item="2">
+          <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/ÁREAS%20COMUNES/Terraza%20de%20juegos%20Safiro%20al%20atardecer.png" alt="Terraza de juegos"
+               loading="lazy" decoding="async"
+               data-full="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/ÁREAS%20COMUNES/Terraza%20de%20juegos%20Safiro%20al%20atardecer.png" />
+          <figcaption class="cap"><span class="nm">Terraza de juegos</span></figcaption>
+        </figure>
+      </div>
+      <button type="button" class="pd-carrusel-arrow prev" data-carrusel-prev aria-label="Área anterior">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+      </button>
+      <button type="button" class="pd-carrusel-arrow next" data-carrusel-next aria-label="Área siguiente">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+      </button>
+    </div>
+    <div class="pd-carrusel-pie">
+      <ol class="pd-carrusel-tira">
+        <li>
+          <button type="button" data-carrusel-ir="0" class="is-active" aria-current="true">
+            <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/ÁREAS%20COMUNES/Vestíbulo%20Safiro%20con%20Vista%20Urbana.png" alt="Vestíbulo" loading="lazy" decoding="async" />
+            <span class="nm">Vestíbulo</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" data-carrusel-ir="1">
+            <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/ÁREAS%20COMUNES/Terraza%20de%20Parrillas%20Safiro%20al%20Atardecer.png" alt="Terraza de parrillas" loading="lazy" decoding="async" />
+            <span class="nm">Terraza de parrillas</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" data-carrusel-ir="2">
+            <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/ÁREAS%20COMUNES/Terraza%20de%20juegos%20Safiro%20al%20atardecer.png" alt="Terraza de juegos" loading="lazy" decoding="async" />
+            <span class="nm">Terraza de juegos</span>
+          </button>
+        </li>
+      </ol>
+      <div class="pd-carrusel-cuenta" data-carrusel-cuenta aria-hidden="true">
+        <span class="i">01</span><span class="s">/</span><span class="t">03</span>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="mo-section mo-section--full" id="planos">
-  <div class="mo-section-head mo-section-head--full">
-    <div class="idx">Planos</div>
+<section class="mo-section mo-section--full" id="galeria">
+  <div class="mo-section-head mo-section-head--full mo-section-head--pegada">
+    <div class="idx">Galería</div>
   </div>
-  <div class="mc-gallery">
-    <figure class="item"><img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/PLANOS/TIPO%20120M2.png" alt="Plano tipo 120 m²" loading="lazy" /></figure>
-    <figure class="item"><img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/PLANOS/TIPO%20140M2.png" alt="Plano tipo 140 m²" loading="lazy" /></figure>
+  <div class="mo-chips-wrap">
+    <div class="mo-chips" data-chips="renders">
+      <button type="button" class="is-active" data-chip="__all">Todas</button>
+      <button type="button" data-chip="fachada">Fachada</button>
+      <button type="button" data-chip="interiores">Interiores</button>
+      <button type="button" data-chip="areas-comunes">Áreas comunes</button>
+    </div>
+  </div>
+  <div class="mc-gallery" data-chip-scope="renders">
+    <figure class="item" data-cat="fachada">
+      <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/EXTERIORES/1.png" alt="Exterior 1" loading="lazy" decoding="async" data-full="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/EXTERIORES/1.png" />
+      <figcaption class="cap"><span>Exterior</span><span class="num">01</span></figcaption>
+    </figure>
+    <figure class="item" data-cat="fachada">
+      <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/EXTERIORES/2.png" alt="Exterior 2" loading="lazy" decoding="async" data-full="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/EXTERIORES/2.png" />
+      <figcaption class="cap"><span>Exterior</span><span class="num">02</span></figcaption>
+    </figure>
+    <figure class="item" data-cat="fachada">
+      <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/EXTERIORES/3.png" alt="Exterior 3" loading="lazy" decoding="async" data-full="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/EXTERIORES/3.png" />
+      <figcaption class="cap"><span>Exterior</span><span class="num">03</span></figcaption>
+    </figure>
+    <figure class="item" data-cat="fachada">
+      <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/EXTERIORES/4.png" alt="Exterior 4" loading="lazy" decoding="async" data-full="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/EXTERIORES/4.png" />
+      <figcaption class="cap"><span>Exterior</span><span class="num">04</span></figcaption>
+    </figure>
+    <figure class="item" data-cat="fachada">
+      <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/EXTERIORES/5.png" alt="Exterior 5" loading="lazy" decoding="async" data-full="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/EXTERIORES/5.png" />
+      <figcaption class="cap"><span>Exterior</span><span class="num">05</span></figcaption>
+    </figure>
+    <figure class="item" data-cat="fachada">
+      <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/EXTERIORES/6.png" alt="Exterior 6" loading="lazy" decoding="async" data-full="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/EXTERIORES/6.png" />
+      <figcaption class="cap"><span>Exterior</span><span class="num">06</span></figcaption>
+    </figure>
+    <figure class="item" data-cat="interiores">
+      <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/INTERIORES/Sala%20moderna%20con%20vista%20al%20atardecer.png" alt="Sala" loading="lazy" decoding="async" data-full="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/INTERIORES/Sala%20moderna%20con%20vista%20al%20atardecer.png" />
+      <figcaption class="cap"><span>Sala</span><span class="num">07</span></figcaption>
+    </figure>
+    <figure class="item" data-cat="interiores">
+      <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/INTERIORES/Cocina%20moderna%20con%20isla%20iluminada.png" alt="Cocina" loading="lazy" decoding="async" data-full="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/INTERIORES/Cocina%20moderna%20con%20isla%20iluminada.png" />
+      <figcaption class="cap"><span>Cocina</span><span class="num">08</span></figcaption>
+    </figure>
+    <figure class="item" data-cat="interiores">
+      <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/INTERIORES/Dormitorio%20moderno%20con%20balcón%20al%20atardecer.png" alt="Dormitorio principal" loading="lazy" decoding="async" data-full="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/INTERIORES/Dormitorio%20moderno%20con%20balcón%20al%20atardecer.png" />
+      <figcaption class="cap"><span>Dormitorio principal</span><span class="num">09</span></figcaption>
+    </figure>
+    <figure class="item" data-cat="interiores">
+      <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/INTERIORES/Dormitorio-oficina%20acogedor%20al%20atardecer.png" alt="Dormitorio oficina" loading="lazy" decoding="async" data-full="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/INTERIORES/Dormitorio-oficina%20acogedor%20al%20atardecer.png" />
+      <figcaption class="cap"><span>Dormitorio oficina</span><span class="num">10</span></figcaption>
+    </figure>
+    <figure class="item" data-cat="interiores">
+      <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/INTERIORES/Baño%20moderno%20con%20ducha%20de%20vidrio%20y%20vanidad%20flotante.png" alt="Baño principal" loading="lazy" decoding="async" data-full="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/INTERIORES/Baño%20moderno%20con%20ducha%20de%20vidrio%20y%20vanidad%20flotante.png" />
+      <figcaption class="cap"><span>Baño principal</span><span class="num">11</span></figcaption>
+    </figure>
+    <figure class="item" data-cat="areas-comunes">
+      <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/ÁREAS%20COMUNES/Vestíbulo%20Safiro%20con%20Vista%20Urbana.png" alt="Vestíbulo" loading="lazy" decoding="async" data-full="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/ÁREAS%20COMUNES/Vestíbulo%20Safiro%20con%20Vista%20Urbana.png" />
+      <figcaption class="cap"><span>Vestíbulo</span><span class="num">12</span></figcaption>
+    </figure>
+    <figure class="item" data-cat="areas-comunes">
+      <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/ÁREAS%20COMUNES/Terraza%20de%20Parrillas%20Safiro%20al%20Atardecer.png" alt="Terraza de parrillas" loading="lazy" decoding="async" data-full="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/ÁREAS%20COMUNES/Terraza%20de%20Parrillas%20Safiro%20al%20Atardecer.png" />
+      <figcaption class="cap"><span>Terraza de parrillas</span><span class="num">13</span></figcaption>
+    </figure>
+    <figure class="item" data-cat="areas-comunes">
+      <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/ÁREAS%20COMUNES/Terraza%20de%20juegos%20Safiro%20al%20atardecer.png" alt="Terraza de juegos" loading="lazy" decoding="async" data-full="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/ÁREAS%20COMUNES/Terraza%20de%20juegos%20Safiro%20al%20atardecer.png" />
+      <figcaption class="cap"><span>Terraza de juegos</span><span class="num">14</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="mo-section pd-planos" id="planos">
+  <div class="mo-section-head mo-section-head--pegada">
+    <div class="idx">Planos de venta</div>
+  </div>
+  <div class="pd-planos-fila">
+    <div class="pd-planos-visor">
+      <div class="pd-visor" data-visor>
+        <div class="pd-visor-marco">
+          <aside class="pd-visor-ficha">
+            <div class="tipo" data-visor-tipo>Tipo 120 m²</div>
+            <dl>
+              <div><dt>Área</dt><dd data-visor-area>120 m²</dd></div>
+              <div><dt>Dorm.</dt><dd data-visor-dorms>2</dd></div>
+              <div><dt>Baños</dt><dd data-visor-banos>2</dd></div>
+            </dl>
+            <div class="nota" data-visor-nota></div>
+            <div class="pd-visor-paso" aria-hidden="true">
+              <span class="i" data-visor-n>01</span><span class="s">/</span><span class="t">02</span>
+            </div>
+          </aside>
+          <div class="pd-visor-lienzo">
+            <img data-visor-img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/PLANOS/TIPO%20120M2.png"
+                 alt="Tipo 120 m²" loading="lazy" decoding="async" />
+            <button type="button" class="pd-visor-arrow prev" data-visor-prev aria-label="Plano anterior">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+            <button type="button" class="pd-visor-arrow next" data-visor-next aria-label="Plano siguiente">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+            <button type="button" class="pd-visor-zoom" data-visor-zoom aria-label="Ampliar el plano">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M15 15l5 5M8 10.5h5M10.5 8v5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+          </div>
+        </div>
+        <ol class="pd-visor-tira" data-visor-tira data-chip-scope="planos">
+          <li data-cat="unidad">
+            <a class="pd-visor-tirai is-active"
+               href="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/PLANOS/TIPO%20120M2.png"
+               data-visor-src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/PLANOS/TIPO%20120M2.png"
+               data-visor-go="0"
+               data-label="Tipo 120 m²" data-area="120 m²"
+               data-dorms="2" data-banos="2" data-nota=""
+               aria-current="true">
+              <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/PLANOS/TIPO%20120M2.png" alt="Tipo 120 m²" loading="lazy" decoding="async" />
+              <span class="nm">Tipo 120 m²</span>
+            </a>
+          </li>
+          <li data-cat="unidad">
+            <a class="pd-visor-tirai"
+               href="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/PLANOS/TIPO%20140M2.png"
+               data-visor-src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/PLANOS/TIPO%20140M2.png"
+               data-visor-go="1"
+               data-label="Tipo 140 m²" data-area="140 m²"
+               data-dorms="3" data-banos="2" data-nota="">
+              <img src="/img/WEB_RA_INMOBILIARIA/PROYECTO%202/PLANOS/TIPO%20140M2.png" alt="Tipo 140 m²" loading="lazy" decoding="async" />
+              <span class="nm">Tipo 140 m²</span>
+            </a>
+          </li>
+        </ol>
+      </div>
+    </div>
+    <div class="pd-planos-form" id="contacto">
+      <div class="pd-form-caja">
+        <form class="mk-form pd-form-form" method="POST" action="https://formspree.io/f/xgakqddl">
+          <div class="mo-eyebrow">Déjanos tus datos</div>
+          <input type="hidden" name="Proyecto" value="Residencial Safiro" />
+          <div class="mk-2col">
+            <label class="mk-field"><span class="lbl">Nombres *</span>
+              <input type="text" name="Nombres" required autocomplete="given-name" placeholder="Nombres" /></label>
+            <label class="mk-field"><span class="lbl">Apellidos *</span>
+              <input type="text" name="Apellidos" required autocomplete="family-name" placeholder="Apellidos" /></label>
+          </div>
+          <div class="mk-2col">
+            <label class="mk-field"><span class="lbl">DNI</span>
+              <input type="text" name="DNI" inputmode="numeric" pattern="[0-9]{8}" maxlength="8"
+                     autocomplete="off" placeholder="12345678" /></label>
+            <label class="mk-field"><span class="lbl">Teléfono *</span>
+              <input type="tel" name="Teléfono" required autocomplete="tel" pattern="[0-9]{11,12}" maxlength="12" placeholder="51999999999" /></label>
+          </div>
+          <div class="mk-actions">
+            <span class="req">(*) Campos obligatorios</span>
+            <span class="fine">Al enviar aceptas nuestra política de privacidad y autorizas a R+A Inmobiliaria a contactarte con fines comerciales.</span>
+            <button class="mo-btn mo-btn--solid" type="submit">Enviar <span class="arr"></span></button>
+          </div>
+        </form>
+      </div>
+    </div>
   </div>
 </section>
 
 </main>
+
+<a class="mo-wpp" href="https://wa.me/51929814001?text=Hola%20R%2BA%2C%20quisiera%20informaci%C3%B3n%20sobre%20sus%20proyectos." target="_blank" rel="noopener" aria-label="Escribirnos por WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.11-.22-.17-.47-.29Z"/>
+  </svg>
+</a>
 
 <footer class="mo-footer">
   <div class="mo-footer-grid">
@@ -174,7 +372,6 @@ d.setAttribute('data-theme','claro');})();</script>
         Facebook</a>
     </div>
   </div>
-
   <div class="mo-footer-rule"></div>
   <div class="mo-footer-avales">
     <span class="lbl">Respaldados por</span>
@@ -184,7 +381,6 @@ d.setAttribute('data-theme','claro');})();</script>
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 7-1.4 1.4L13 8.8V19h-2V8.8l-4.6 4.6L5 12z"/></svg>
     </a>
   </div>
-
   <div class="mo-footer-rule"></div>
   <div class="mo-footer-fine">
     <div>© 2026 R+A Inmobiliaria S.A.C. · Trujillo · Perú</div>
